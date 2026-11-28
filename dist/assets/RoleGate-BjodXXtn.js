@@ -1,1 +1,0 @@
-import{g as e}from"./index-CAaCLK-F.js";function t({allow:t=[],children:n,fallback:r=null}){let{user:i}=e();return!i||t.length&&!t.includes(i.role)?r:n}export{t};
