@@ -1,0 +1,242 @@
+[
+  {
+    "id": "interview-001",
+    "candidateId": "cand-001",
+    "jobId": "job-001",
+    "interviewerId": "user-recruiter",
+    "startsAt": "2026-11-01T09:00:00",
+    "status": "Scheduled"
+  },
+  {
+    "id": "interview-002",
+    "candidateId": "cand-002",
+    "jobId": "job-002",
+    "interviewerId": "user-interviewer",
+    "startsAt": "2026-11-02T10:00:00",
+    "status": "Completed"
+  },
+  {
+    "id": "interview-003",
+    "candidateId": "cand-003",
+    "jobId": "job-003",
+    "interviewerId": "user-recruiter",
+    "startsAt": "2026-11-03T11:00:00",
+    "status": "Cancelled"
+  },
+  {
+    "id": "interview-004",
+    "candidateId": "cand-004",
+    "jobId": "job-004",
+    "interviewerId": "user-interviewer",
+    "startsAt": "2026-11-04T12:00:00",
+    "status": "Scheduled"
+  },
+  {
+    "id": "interview-005",
+    "candidateId": "cand-005",
+    "jobId": "job-005",
+    "interviewerId": "user-recruiter",
+    "startsAt": "2026-11-05T13:00:00",
+    "status": "Completed"
+  },
+  {
+    "id": "interview-006",
+    "candidateId": "cand-006",
+    "jobId": "job-006",
+    "interviewerId": "user-interviewer",
+    "startsAt": "2026-11-06T14:00:00",
+    "status": "Cancelled"
+  },
+  {
+    "id": "interview-007",
+    "candidateId": "cand-007",
+    "jobId": "job-007",
+    "interviewerId": "user-recruiter",
+    "startsAt": "2026-11-07T15:00:00",
+    "status": "Scheduled"
+  },
+  {
+    "id": "interview-008",
+    "candidateId": "cand-008",
+    "jobId": "job-008",
+    "interviewerId": "user-interviewer",
+    "startsAt": "2026-11-08T16:00:00",
+    "status": "Completed"
+  },
+  {
+    "id": "interview-009",
+    "candidateId": "cand-009",
+    "jobId": "job-009",
+    "interviewerId": "user-recruiter",
+    "startsAt": "2026-11-09T09:00:00",
+    "status": "Cancelled"
+  },
+  {
+    "id": "interview-010",
+    "candidateId": "cand-010",
+    "jobId": "job-010",
+    "interviewerId": "user-interviewer",
+    "startsAt": "2026-11-10T10:00:00",
+    "status": "Scheduled"
+  },
+  {
+    "id": "interview-011",
+    "candidateId": "cand-011",
+    "jobId": "job-011",
+    "interviewerId": "user-recruiter",
+    "startsAt": "2026-11-11T11:00:00",
+    "status": "Completed"
+  },
+  {
+    "id": "interview-012",
+    "candidateId": "cand-012",
+    "jobId": "job-012",
+    "interviewerId": "user-interviewer",
+    "startsAt": "2026-11-12T12:00:00",
+    "status": "Cancelled"
+  },
+  {
+    "id": "interview-013",
+    "candidateId": "cand-013",
+    "jobId": "job-001",
+    "interviewerId": "user-recruiter",
+    "startsAt": "2026-11-13T13:00:00",
+    "status": "Scheduled"
+  },
+  {
+    "id": "interview-014",
+    "candidateId": "cand-014",
+    "jobId": "job-002",
+    "interviewerId": "user-interviewer",
+    "startsAt": "2026-11-14T14:00:00",
+    "status": "Completed"
+  },
+  {
+    "id": "interview-015",
+    "candidateId": "cand-015",
+    "jobId": "job-003",
+    "interviewerId": "user-recruiter",
+    "startsAt": "2026-11-15T15:00:00",
+    "status": "Cancelled"
+  },
+  {
+    "id": "interview-016",
+    "candidateId": "cand-016",
+    "jobId": "job-004",
+    "interviewerId": "user-interviewer",
+    "startsAt": "2026-11-16T16:00:00",
+    "status": "Scheduled"
+  },
+  {
+    "id": "interview-017",
+    "candidateId": "cand-017",
+    "jobId": "job-005",
+    "interviewerId": "user-recruiter",
+    "startsAt": "2026-11-17T09:00:00",
+    "status": "Completed"
+  },
+  {
+    "id": "interview-018",
+    "candidateId": "cand-018",
+    "jobId": "job-006",
+    "interviewerId": "user-interviewer",
+    "startsAt": "2026-11-18T10:00:00",
+    "status": "Cancelled"
+  },
+  {
+    "id": "interview-019",
+    "candidateId": "cand-019",
+    "jobId": "job-007",
+    "interviewerId": "user-recruiter",
+    "startsAt": "2026-11-19T11:00:00",
+    "status": "Scheduled"
+  },
+  {
+    "id": "interview-020",
+    "candidateId": "cand-020",
+    "jobId": "job-008",
+    "interviewerId": "user-interviewer",
+    "startsAt": "2026-11-20T12:00:00",
+    "status": "Completed"
+  },
+  {
+    "id": "interview-021",
+    "candidateId": "cand-021",
+    "jobId": "job-009",
+    "interviewerId": "user-recruiter",
+    "startsAt": "2026-11-21T13:00:00",
+    "status": "Cancelled"
+  },
+  {
+    "id": "interview-022",
+    "candidateId": "cand-022",
+    "jobId": "job-010",
+    "interviewerId": "user-interviewer",
+    "startsAt": "2026-11-22T14:00:00",
+    "status": "Scheduled"
+  },
+  {
+    "id": "interview-023",
+    "candidateId": "cand-023",
+    "jobId": "job-011",
+    "interviewerId": "user-recruiter",
+    "startsAt": "2026-11-23T15:00:00",
+    "status": "Completed"
+  },
+  {
+    "id": "interview-024",
+    "candidateId": "cand-024",
+    "jobId": "job-012",
+    "interviewerId": "user-interviewer",
+    "startsAt": "2026-11-24T16:00:00",
+    "status": "Cancelled"
+  },
+  {
+    "id": "interview-025",
+    "candidateId": "cand-025",
+    "jobId": "job-001",
+    "interviewerId": "user-recruiter",
+    "startsAt": "2026-11-01T09:00:00",
+    "status": "Scheduled"
+  },
+  {
+    "id": "interview-026",
+    "candidateId": "cand-026",
+    "jobId": "job-002",
+    "interviewerId": "user-interviewer",
+    "startsAt": "2026-11-02T10:00:00",
+    "status": "Completed"
+  },
+  {
+    "id": "interview-027",
+    "candidateId": "cand-027",
+    "jobId": "job-003",
+    "interviewerId": "user-recruiter",
+    "startsAt": "2026-11-03T11:00:00",
+    "status": "Cancelled"
+  },
+  {
+    "id": "interview-028",
+    "candidateId": "cand-028",
+    "jobId": "job-004",
+    "interviewerId": "user-interviewer",
+    "startsAt": "2026-11-04T12:00:00",
+    "status": "Scheduled"
+  },
+  {
+    "id": "interview-029",
+    "candidateId": "cand-029",
+    "jobId": "job-005",
+    "interviewerId": "user-recruiter",
+    "startsAt": "2026-11-05T13:00:00",
+    "status": "Completed"
+  },
+  {
+    "id": "interview-030",
+    "candidateId": "cand-030",
+    "jobId": "job-006",
+    "interviewerId": "user-interviewer",
+    "startsAt": "2026-11-06T14:00:00",
+    "status": "Cancelled"
+  }
+]

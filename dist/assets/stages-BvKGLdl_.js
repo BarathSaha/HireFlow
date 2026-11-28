@@ -1,0 +1,1 @@
+var e=[`Applied`,`Screening`,`Interview`,`Offer`,`Hired`,`Rejected`];export{e as t};

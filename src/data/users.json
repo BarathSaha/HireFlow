@@ -1,0 +1,20 @@
+[
+  {
+    "id": "user-admin",
+    "name": "Alex Rivera",
+    "email": "admin@hireflow.demo",
+    "role": "admin"
+  },
+  {
+    "id": "user-recruiter",
+    "name": "Priya Shah",
+    "email": "recruiter@hireflow.demo",
+    "role": "recruiter"
+  },
+  {
+    "id": "user-interviewer",
+    "name": "Jordan Lee",
+    "email": "interviewer@hireflow.demo",
+    "role": "interviewer"
+  }
+]
